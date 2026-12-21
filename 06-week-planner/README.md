@@ -2,7 +2,7 @@
 
 *Updated Dec 2026*
 
-> **Pasted this link into Claude?** You're in the right place. The full guide Claude follows is [`week-planner.md`](https://raw.githubusercontent.com/Lily-Tewolde/ai-guides/plan-and-reset-guides/06-week-planner/week-planner.md). Claude reads it, checks whether it can see your calendar, and then asks you to brain dump everything on your mind. Nothing goes on your calendar until you say yes.
+> **Pasted this link into Claude?** You're in the right place. The full guide Claude follows is [`week-planner.md`](https://raw.githubusercontent.com/Lily-Tewolde/ai-guides/main/06-week-planner/week-planner.md). Claude reads it, checks whether it can see your calendar, and then asks you to brain dump everything on your mind. Nothing goes on your calendar until you say yes.
 
 I'm very type A and very ambitious, and I used to have a list of a million tasks that overwhelmed me before lunch. Overlapping deadlines, coffee chats, meetings, grocery runs, appointments. Now I plan my whole week with Claude in less time than it takes to make a coffee.
 
