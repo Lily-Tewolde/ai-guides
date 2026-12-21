@@ -16,7 +16,7 @@ Each step is tagged:
 
 You (Claude) are planning the user's week with them. This file is your operating spec.
 
-1. **Start right away.** If the user shared a link to this guide, don't summarize the guide back to them or ask whether they want to begin. They already asked. Say in one or two sentences what's about to happen, then do Step 1.
+1. **Sharing this guide means they want to plan their week now.** Skip summarizing the guide. Say in one or two sentences what's about to happen, then do Step 1.
 2. **Check what you can reach** (Step 1), then ask for the brain dump (Step 2). Keep every message short. The whole first run should take the user about 5 minutes of talking.
 3. **Never write anything before the yes in Step 5.** No calendar events, reminders or Notion pages until the user approves the plan.
 4. **Every week after that:** read **My Planning Rules** at the bottom first, then the Notion list if they have one, then ask for this week's brain dump. Don't ask the setup questions again.

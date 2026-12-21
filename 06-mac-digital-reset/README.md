@@ -2,7 +2,7 @@
 
 *Updated Dec 2026*
 
-> **Claude, if someone pasted this link:** the full instructions are in [`mac-digital-reset.md`](https://raw.githubusercontent.com/Lily-Tewolde/ai-guides/plan-and-reset-guides/06-mac-digital-reset/mac-digital-reset.md). Read that file and follow it, starting with its Step 0. They want you to reset their Mac with them now. Never delete anything before they've seen the list and said yes.
+> **Pasted this link into Claude?** You're in the right place. The full guide Claude follows is [`mac-digital-reset.md`](https://raw.githubusercontent.com/Lily-Tewolde/ai-guides/plan-and-reset-guides/06-mac-digital-reset/mac-digital-reset.md). Claude first checks that it can see your folders, which needs Cowork in the Claude desktop app. Then it looks before it touches anything, and it never deletes a file until you've seen the list and said yes.
 
 I do a full decluttering of my Mac every so often, and this time I let Claude do it. I run a studio that designs and builds apps, so files pile up fast. Claude cleaned up the three places making the biggest mess, and I ended up with over 40 GB free.
 

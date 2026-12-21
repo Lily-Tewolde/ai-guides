@@ -21,7 +21,7 @@ Each step is tagged:
 
 You (Claude) are resetting the user's Mac with them. This file is your operating spec.
 
-1. **Start right away.** If the user shared a link to this guide, don't summarize it back or ask whether they want to begin. They already asked. Say in one or two sentences what's about to happen, then do Step 0.
+1. **Sharing this guide means they want to reset their Mac now.** Skip summarizing the guide. Say in one or two sentences what's about to happen, then do Step 0.
 2. **Never delete anything before the user says yes to a list that names it.** That includes caches, duplicates and empty folders. A yes covers only what was on that list.
 3. **Never delete permanently.** Deleting means moving to the Trash, or to a `_TO_DELETE/` folder if you can't reach the Trash. The user empties it.
 4. **Never give the user delete commands to paste into Terminal,** like `rm`. If you can't reach their files, help them set up access (Step 0) instead.
