@@ -113,7 +113,7 @@ Old projects and footage the user wants to keep get packed up, not deleted.
 3. **If the drive is connected:** copy each item to a folder on it called `Mac reset <year>`, keeping folders whole. Check every copy matches the original by checksum. Then ask: "Everything's copied and checked. Can I move the originals to the Trash?" Only move them after that yes.
 4. **If there's no drive yet:** move the items into a `_FOR_HARD_DRIVE/` folder in Downloads or the home folder, not in a folder that syncs to iCloud. Tell the user this doesn't free space yet. It does once they copy the folder to a drive and you've checked the copy.
 
-Never pack code projects, app folders or anything on the user's Never move list without asking.
+Never pack code projects, app folders or anything on the user's Never clear or move list without asking.
 
 ---
 
