@@ -1,6 +1,6 @@
-# Mac Digital Reset: The Prompt File
+# Mac Reset: A Universal Guide
 
-This is the reset file from my "new year digital reset" video. Give it to Claude Cowork and say: **"Read the Mac Digital Reset file and reset my Mac."**
+This is the reset file from my "new year digital reset" video. Give it to Claude Cowork and say: **"Read the Mac Reset file and reset my Mac."**
 
 Claude cleans up the three places that make the biggest mess on a Mac:
 1. **Junk clogging your storage,** like old installers and caches

@@ -1,6 +1,6 @@
-# Plan My Week: The Project File
+# Week Planner: A Universal Guide
 
-This is the project file from my "organise your week with AI" video. Give it to Claude and say: **"Read the Plan My Week file and plan my week with me."**
+This is the project file from my "organise your week with AI" video. Give it to Claude and say: **"Read the Week Planner file and plan my week."**
 
 Claude takes everything in your head, checks it against your calendar, helps you decide what actually comes first, and then puts each task where it belongs: a calendar event, a reminder, or your Notion list for later.
 

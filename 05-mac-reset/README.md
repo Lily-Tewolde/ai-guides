@@ -1,8 +1,8 @@
-# How to do a digital reset of your Mac with Claude
+# How to reset your Mac with Claude
 
 *Updated Dec 2026*
 
-> **Pasted this link into Claude?** You're in the right place. The full guide Claude follows is [`mac-digital-reset.md`](https://raw.githubusercontent.com/Lily-Tewolde/ai-guides/main/06-mac-digital-reset/mac-digital-reset.md). Claude first checks that it can see your folders, which needs Cowork in the Claude desktop app. Then it looks before it touches anything, and it never deletes a file until you've seen the list and said yes.
+> **Pasted this link into Claude?** You're in the right place. The full guide Claude follows is [`mac-reset.md`](https://raw.githubusercontent.com/Lily-Tewolde/ai-guides/plan-and-reset-guides/05-mac-reset/mac-reset.md). Claude first checks that it can see your folders, which needs Cowork in the Claude desktop app. Then it looks before it touches anything, and it never deletes a file until you've seen the list and said yes.
 
 I do a full decluttering of my Mac every so often, and this time I let Claude do it. I run a studio that designs and builds apps, so files pile up fast. Claude cleaned up the three places making the biggest mess, and I ended up with over 40 GB free.
 
@@ -22,15 +22,15 @@ My golden rule is understand before you delete. So Claude only clears what's saf
 Open Cowork in the Claude desktop app and paste this link:
 
 ```text
-https://github.com/Lily-Tewolde/ai-guides/tree/main/06-mac-digital-reset
+https://github.com/Lily-Tewolde/ai-guides/tree/main/05-mac-reset
 ```
 
-That's it. Claude reads the [reset file](mac-digital-reset.md), checks it can see your folders, and starts.
+That's it. Claude reads the [reset file](mac-reset.md), checks it can see your folders, and starts.
 
-**Want to run it again next year?** Download [`mac-digital-reset.md`](mac-digital-reset.md), put it in a folder Cowork can see, then say:
+**Want to run it again next year?** Download [`mac-reset.md`](mac-reset.md), put it in a folder Cowork can see, then say:
 
 ```text
-Read the Mac Digital Reset file and reset my Mac.
+Read the Mac Reset file and reset my Mac.
 ```
 
 ## What you need

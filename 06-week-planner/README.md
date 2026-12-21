@@ -2,7 +2,7 @@
 
 *Updated Dec 2026*
 
-> **Pasted this link into Claude?** You're in the right place. The full guide Claude follows is [`plan-my-week.md`](https://raw.githubusercontent.com/Lily-Tewolde/ai-guides/main/05-plan-my-week/plan-my-week.md). Claude reads it, checks whether it can see your calendar, and then asks you to brain dump everything on your mind. Nothing goes on your calendar until you say yes.
+> **Pasted this link into Claude?** You're in the right place. The full guide Claude follows is [`week-planner.md`](https://raw.githubusercontent.com/Lily-Tewolde/ai-guides/plan-and-reset-guides/06-week-planner/week-planner.md). Claude reads it, checks whether it can see your calendar, and then asks you to brain dump everything on your mind. Nothing goes on your calendar until you say yes.
 
 I'm very type A and very ambitious, and I used to have a list of a million tasks that overwhelmed me before lunch. Overlapping deadlines, coffee chats, meetings, grocery runs, appointments. Now I plan my whole week with Claude in less time than it takes to make a coffee.
 
@@ -22,15 +22,15 @@ This is the project file from my video, plus the steps. Claude takes your brain 
 Paste this link into Claude:
 
 ```text
-https://github.com/Lily-Tewolde/ai-guides/tree/main/05-plan-my-week
+https://github.com/Lily-Tewolde/ai-guides/tree/main/06-week-planner
 ```
 
-That's it. Claude reads the [project file](plan-my-week.md) and starts by asking for your brain dump.
+That's it. Claude reads the [project file](week-planner.md) and starts by asking for your brain dump.
 
-**Want to reuse it every week?** Download [`plan-my-week.md`](plan-my-week.md), add it to a Claude Project or a Cowork folder, then say:
+**Want to reuse it every week?** Download [`week-planner.md`](week-planner.md), add it to a Claude Project or a Cowork folder, then say:
 
 ```text
-Read the Plan My Week file and plan my week with me.
+Read the Week Planner file and plan my week.
 ```
 
 ## What you need
