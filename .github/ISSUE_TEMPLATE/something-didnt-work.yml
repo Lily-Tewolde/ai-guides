@@ -15,6 +15,7 @@ body:
         - How to audit and tailor your resume with Claude
         - How to organize your Desktop with Claude
         - How to organize a messy image folder with Claude
+        - How to live 5 years in 6 months with Claude
     validations:
       required: true
   - type: input
