@@ -43,7 +43,9 @@ Then organize what they said into **one page**: the four areas, with 2 to 4 line
 
 - If an area is empty, ask about it once. If they want to leave it empty, leave it empty.
 - If two goals pull against each other, say so in one line and let them choose.
-- Don't add goals they didn't mention.
+- Don't add goals they didn't mention, and don't make a goal narrower or bigger than what they said. If they said "less stress", write "I have less stress", not "I have less stress about money". If a detail would help, ask for it in a question under the page.
+- If their start date has already passed, say so and give them both choices: keep it and join at the week they'd be in now, or pick a new date. Don't choose for them.
+- If they're worried about debt or money, be kind about it first. Then tell them free, nonprofit debt advice exists and can help. Don't recommend a loan, an investment or a product.
 
 Show the page and ask what's missing or wrong. Then go to Step 2.
 
@@ -99,14 +101,29 @@ For each sprint, ask this question, word for word:
 Say 6 weeks instead of 5 for Sprint 5.
 
 - **Do Sprint 1 first.** Ask the question, let them answer, and turn the answer into a checklist.
-- **Then do Sprints 2 to 5 in one message.** Ask the same question for each one, with a draft checklist under it, so they can fix a draft instead of starting from nothing.
+- **Then do Sprints 2 to 5 in one message.** Write the question out again for each one, with a draft checklist under it, so they can fix a draft instead of starting from nothing.
+
+Every sprint looks like this:
+
+```text
+Sprint 2: Get my first 3 customers
+If I only had 5 weeks to make a full year of progress, what would I actually do this week?
+[ ] Career and money: message 5 people who might want a cake (30 minutes)
+[ ] Career and money: bake 1 order or practice cake (2 hours)
+[ ] Career and money: set up a page with prices (30 minutes, week 1 only)
+[ ] Health: walk 20 minutes, 3 times
+[ ] Relationships: call my sister once (15 minutes)
+[ ] Growth: read for 15 minutes, 3 times
+Busiest week: 5 hours. Other weeks: 4 and a half.
+```
 
 Rules for every checklist:
 
-- **Group it by area.** The focus area gets 2 or 3 actions. Every other area gets 1, or none if they left it empty.
+- **Group it by area.** The focus area gets 2 or 3 actions, one-time ones included. Every other area gets exactly 1, or none if they left it empty.
 - **Every action is something you can tick off this week.** It says what, and how many times or how long. "Run 3 times a week" works. "Get fit" doesn't.
-- **Only actions they control.** "Send 5 pitches" works. "Get 5 clients" doesn't.
-- **Keep it doable.** Add up the hours and tell them the total. If it doesn't fit around their work and life, cut it before they start.
+- **Every line repeats every week, unless you mark it.** Booking, buying, signing up and looking something up usually happen once. Put the week number next to those, like "Book my theory test (week 1 only)", so they don't come back every Sunday.
+- **Only actions they control.** "Send 5 pitches" works. "Get 5 clients" doesn't. If it needs someone else's yes, the action is asking: "Ask my brother for a call", not "Have a call with my brother".
+- **Keep it doable.** Give every action a time, add up the busiest week with its one-time actions included, and write that total under the checklist. If it's more time than they have, move a one-time action to a quieter week or cut something. Aim for a bit less than they said, not right up to it.
 - **Start from where they are now.** If you don't know, ask. Someone who has never run starts with walking and short runs. If they mention an injury or a health condition, suggest they check with their doctor first.
 
 Get a yes on all five, then go to Step 4.
@@ -158,11 +175,16 @@ If your message box still shows **Chat** and **Cowork**, go to **Scheduled** in 
 
 ### Or use Claude Duet
 
-Claude Duet is on Pro, Max, Ultra and Team, and it isn't in the UK, Switzerland or the EEA yet. It can repeat something on a schedule, and your messages stay in one ongoing chat.
+Claude Duet is on Pro, Max, Ultra and Team, and it isn't in the UK, Switzerland or the EEA yet. It can repeat something on a schedule.
 
 1. Open Claude Duet on your phone or Mac, or at [claude.ai/duet](https://claude.ai/duet), and sign in.
-2. Send the same message as above, with your check-in under it.
-3. Every Sunday, answer it like you'd answer a text.
+2. Add a channel with a short name, like "5-year plan". A channel is a separate chat for one topic, so your plan stays apart from everything else.
+3. In that channel, send the same message as above, with your check-in under it.
+4. On your first Sunday, look in the channel and in your main chat. Anthropic's pages say Duet messages you in your main chat, but not whether a repeating check-in shows up in a channel. Answer it wherever it lands.
+
+**To change or stop it,** tell Duet, like "Stop my Sunday check-in". In Duet's settings, **Pause all scheduled tasks** pauses everything at once, your morning brief included. Anthropic's pages don't say where to see a list of what you've scheduled, so ask Duet.
+
+**Using Notion?** I haven't confirmed that Duet can update a Notion page, so this guide doesn't count on it.
 
 Use a scheduled task or Duet, not both, or you'll get asked twice.
 
@@ -291,16 +313,16 @@ MY WEEKLY NON-NEGOTIABLES
 HOW TO RUN IT
 1. Check today's date. If you can't see it, ask me. If it's before my start date, tell me when I start and stop there. If it's more than 2 days after my last Sunday, tell me my 6 months are done and stop there.
 2. Find my week in the list of Sundays. If today is on the list, that's my week. If today is Monday or Tuesday, I'm doing this late, so use the Sunday that just passed, if it's on the list. On any other day, use the next Sunday on the list.
-3. Tell me which sprint and week I'm in, like "Sprint 2 of 5, week 3 of 5", and my focus.
-4. Show this sprint's checklist and my non-negotiables as boxes to tick.
+3. Tell me which sprint and week I'm in, like "Sprint 2 of 5, week 3 of 5", and my focus. If it's Sprint 5, week 6, the next line is: "This is your last check-in. If it's scheduled, you can turn it off after today."
+4. Show this sprint's checklist and my non-negotiables as boxes to tick. If an action says it's for one week only, like "week 1 only", leave it out in the other weeks.
 5. Then ask me these three questions in one message, and wait for my answers:
    - What went well?
    - What didn't get done?
    - What are the 3 most important things for next week?
    If you can see the 3 things I picked last week, show them too. If you can't, ask me what they were. Don't guess.
-6. After I answer, give me my 3 things for next week as a short list. If something didn't get done, help me make it smaller, move it or drop it. No guilt.
+6. After I answer, give me my 3 things for next week as a short list. If something didn't get done, help me make it smaller, move it or drop it. No guilt. If it was for one week only, it won't be on next week's list, so make it one of my 3 things unless I say to drop it.
 7. If this is the last week of Sprint 1, 2, 3 or 4, tell me what the next sprint's focus and checklist are before you ask about next week, and ask if I want to change anything.
-8. If this is the last week of Sprint 5, skip the question about next week. Ask what changed in the last 6 months and what I want to do next, and remind me to turn this check-in off if it's scheduled.
+8. If this is the last week of Sprint 5, skip the question about next week. Ask what changed in the last 6 months and what I want to do next instead.
 ```
 
 ---
