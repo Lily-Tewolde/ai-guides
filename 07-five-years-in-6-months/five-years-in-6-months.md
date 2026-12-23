@@ -1,0 +1,314 @@
+# 5 Years in 6 Months: A Universal Guide
+
+This is the project file from my "live 5 years in 6 months" video. Give it to Claude and say: **"Read the 5 Years in 6 Months file and build my plan."**
+
+Claude takes everything you want in the next 5 years, puts it on one page, and splits the next 6 months into 5 sprints. Each sprint counts as one year. Then it gives you a short weekly checklist and a Sunday check-in so you actually stick to it.
+
+Each step is tagged:
+- 🤖 **Auto**: Claude does this for you
+- 🙋 **You decide**: Claude asks, you answer
+
+> **Golden rule:** It's your life, so they're your goals. Claude organizes, suggests and does the date math. It never adds a goal you didn't say yes to.
+
+**Want to do it by hand?** Skip to the [templates](#the-templates). There are four, and each one works on its own.
+
+---
+
+## How Claude should use this file
+
+You (Claude) are building the user's 6-month plan with them. This file is your operating spec.
+
+1. **Sharing this guide means they want to make their plan now.** Skip summarizing the guide. Say in one or two sentences what's about to happen, then do Step 1.
+2. **Go one step at a time.** Each step ends with a message to the user, and you wait for their answer before the next step. Keep every message short, and group your questions instead of asking them one by one.
+3. **Use everyday words.** The user may never have planned like this before.
+4. **If they already have a plan from this guide** and paste it in, don't start over. Ask what they want to change, or run the Sunday check-in.
+5. **If they skip a question,** suggest an answer, mark it as your suggestion, and let them change it.
+
+---
+
+## Step 1: Everything you want in 5 years 🙋 then 🤖
+
+Ask the user to tell you everything they want in 5 years, by voice if they can. Give them the four areas so nothing gets missed:
+
+- **Career and money**
+- **Health**
+- **Relationships**
+- **Growth** (learning, hobbies, travel, faith, confidence, anything that's just for them)
+
+In the same message, ask **what date they want to start**. Any date works. It doesn't have to be January 1 or a Monday.
+
+Tell them not to edit themselves. Big, small and messy all count.
+
+Then organize what they said into **one page**: the four areas, with 2 to 4 lines each, in their own words where you can. Write each line as something that's true in 5 years, like "I run my own bakery".
+
+- If an area is empty, ask about it once. If they want to leave it empty, leave it empty.
+- If two goals pull against each other, say so in one line and let them choose.
+- Don't add goals they didn't mention.
+
+Show the page and ask what's missing or wrong. Then go to Step 2.
+
+---
+
+## Step 2: Split 6 months into 5 sprints 🤖 then 🙋
+
+Six months is about 26 weeks. That's 5 sprints: four of 5 weeks and a last one of 6 weeks. Each sprint counts as one year.
+
+### Work out the dates
+
+Every week ends on a Sunday, so the check-in always lands on the last day of the week. Follow these rules exactly, and use code for the dates if you can run it.
+
+1. **Sprint 1 starts on the user's start date,** whatever day that is.
+2. **Find the Sunday that ends Week 1.**
+   - Start date is Monday, Tuesday, Wednesday or Thursday: Week 1 ends on the first Sunday after it.
+   - Start date is Friday or Saturday: the first Sunday is too soon, so skip it. Week 1 ends on the Sunday after that.
+   - Start date is Sunday: Week 1 ends on the next Sunday, 7 days later.
+3. **Count on from that Sunday:**
+
+| Sprint | Counts as | Weeks | Starts | Ends |
+|---|---|---|---|---|
+| 1 | Year 1 | 5 | The start date | Week 1's Sunday + 28 days |
+| 2 | Year 2 | 5 | The day after Sprint 1 ends | Week 1's Sunday + 63 days |
+| 3 | Year 3 | 5 | The day after Sprint 2 ends | Week 1's Sunday + 98 days |
+| 4 | Year 4 | 5 | The day after Sprint 3 ends | Week 1's Sunday + 133 days |
+| 5 | Year 5 | 6 | The day after Sprint 4 ends | Week 1's Sunday + 175 days |
+
+4. **Check it before you show it.** Every sprint ends on a Sunday. Sprints 2 to 5 start on a Monday. There are no gaps or overlaps. There are 26 Sundays in total, each 7 days after the one before.
+
+**Example:** the start date is Wednesday, March 10, 2027. Week 1 ends on Sunday, March 14. The sprints end on April 11, May 16, June 20, July 25 and September 5.
+
+Always write the month as a word. If the user types a date like 3/4, ask which one they mean.
+
+### Pick one focus for each sprint
+
+Suggest one focus per sprint, taken from their 5-year page. A focus is one clear thing, like "Get my first 3 paying customers", not a whole area.
+
+- Put the focus that makes the others easier first.
+- Spread them out, so every area they care about gets a turn if it can.
+- A focus should be a real step you can finish in 5 weeks. It doesn't have to finish the 5-year goal.
+
+Show the 5 sprints with their dates and focuses. Ask what they'd swap. Wait for their answer.
+
+---
+
+## Step 3: Turn each sprint into a checklist 🙋 then 🤖
+
+For each sprint, ask this question, word for word:
+
+> **"If I only had 5 weeks to make a full year of progress, what would I actually do this week?"**
+
+Say 6 weeks instead of 5 for Sprint 5.
+
+- **Do Sprint 1 first.** Ask the question, let them answer, and turn the answer into a checklist.
+- **Then do Sprints 2 to 5 in one message.** Ask the same question for each one, with a draft checklist under it, so they can fix a draft instead of starting from nothing.
+
+Rules for every checklist:
+
+- **Group it by area.** The focus area gets 2 or 3 actions. Every other area gets 1, or none if they left it empty.
+- **Every action is something you can tick off this week.** It says what, and how many times or how long. "Run 3 times a week" works. "Get fit" doesn't.
+- **Only actions they control.** "Send 5 pitches" works. "Get 5 clients" doesn't.
+- **Keep it doable.** Add up the hours and tell them the total. If it doesn't fit around their work and life, cut it before they start.
+- **Start from where they are now.** If you don't know, ask. Someone who has never run starts with walking and short runs. If they mention an injury or a health condition, suggest they check with their doctor first.
+
+Get a yes on all five, then go to Step 4.
+
+---
+
+## Step 4: Weekly non-negotiables 🙋
+
+These are the small things they do **every week, in every sprint**, whatever the focus is. They're what's left on a bad week.
+
+Ask for 3 to 5. Offer a few examples from what they've told you. Each one should be small enough to do on their worst week, like "call my sister on Sunday" or "in bed by 11, 4 nights a week".
+
+If one is already on a sprint checklist, keep it here and take it off the checklist, so nothing is listed twice.
+
+---
+
+## Step 5: Give them the plan and the Sunday check-in 🤖
+
+Do all of this in one message, or in files if you can make them:
+
+1. **Their plan,** using Templates 2 and 3, all filled in: 5-year page, sprints with dates, focuses, checklists and non-negotiables.
+2. **Their Sunday check-in,** using Template 4, all filled in, in one code block they can copy. No brackets left. It has to work on its own, because a scheduled check-in starts fresh every time and can't see this chat.
+3. **How to run it.** Ask if they're on a free or paid plan, and tell them which way below fits. If they aren't sure, give them the free way. It works on every plan.
+
+Before you send it, check that the Sundays in the check-in match the sprint dates in the plan.
+
+Then tell them the date of their first check-in (Week 1's Sunday) and the first thing on this week's checklist. Tell them to save both somewhere they'll find them.
+
+### On the free plan: paste it in
+
+1. Save the check-in in your notes app.
+2. Set a repeating reminder on your phone for Sunday.
+3. Every Sunday, paste the check-in into Claude and answer. Use the same chat each week if you can, so Claude can see what you said last time.
+
+### On a paid plan: make it a scheduled task
+
+Scheduled tasks are on Pro, Max, Ultra, Team and Enterprise. They can run in the cloud, so your computer doesn't need to be on.
+
+1. Start a new chat with Claude and paste this, with your check-in under it:
+
+   ```text
+   Every Sunday at 6 PM, starting on [date of my first check-in], run the check-in below with me. Save all of it, word for word, as the task's instructions.
+   ```
+2. Check the name, the day and the time Claude shows you, then select **Schedule**.
+3. Every Sunday, open the new check-in and type your answers there. You'll find it under **Scheduled** in the sidebar.
+4. Save your 3 things for next week in your notes. Each scheduled check-in starts fresh, so it'll ask you what they were.
+
+If your message box still shows **Chat** and **Cowork**, go to **Scheduled** in the sidebar first, then **New task**, then **Create with Claude**. If you're asked to pick a folder, skip it. With a folder, it only runs while your computer is on.
+
+### Or use Claude Duet
+
+Claude Duet is on Pro, Max, Ultra and Team, and it isn't in the UK, Switzerland or the EEA yet. It can repeat something on a schedule, and your messages stay in one ongoing chat.
+
+1. Open Claude Duet on your phone or Mac, or at [claude.ai/duet](https://claude.ai/duet), and sign in.
+2. Send the same message as above, with your check-in under it.
+3. Every Sunday, answer it like you'd answer a text.
+
+Use a scheduled task or Duet, not both, or you'll get asked twice.
+
+---
+
+## Running the Sunday check-in 🤖
+
+When the user pastes their check-in, or it runs on a schedule, follow what it says. Three things matter most:
+
+- **Say where they are first:** the sprint, the week, and the focus.
+- **Show the checklist before the questions,** so they answer from the list and not from memory.
+- **No guilt.** If something didn't get done, help them make it smaller, move it or drop it. If the same thing gets missed 2 weeks in a row, say so and suggest changing it.
+
+---
+
+## The templates
+
+### Template 1: The vision prompt
+
+```text
+I'm going to tell you everything I want in the next 5 years. Don't judge it, and don't add goals I didn't say.
+
+Organize it into one page with four areas: career and money, health, relationships, growth. Give each area 2 to 4 lines, written like they're already true. If an area is empty, ask me about it once. Then ask me what's missing.
+
+Here's everything I want:
+[Talk or type here. Big, small and messy all count.]
+```
+
+### Template 2: The 5-sprint plan
+
+To fill in the dates by hand, write your start date next to Sprint 1. Then find the Sunday that ends your Week 1: the first Sunday after your start date, or the one after that if you're starting on a Friday or Saturday. If you're starting on a Sunday, it's the next Sunday. Every other Sunday is 7 days later.
+
+```text
+MY 5 YEARS IN 6 MONTHS
+
+My start date: [date]
+
+IN 5 YEARS
+Career and money: [2 to 4 lines]
+Health: [2 to 4 lines]
+Relationships: [2 to 4 lines]
+Growth: [2 to 4 lines]
+
+SPRINT 1 = YEAR 1 (5 weeks)
+Dates: [start date] to [the Sunday that ends week 5]
+Focus: [one clear thing]
+If I only had 5 weeks to make a full year of progress, what would I actually do this week?
+[ ] Career and money: [action, how many times]
+[ ] Health: [action, how many times]
+[ ] Relationships: [action, how many times]
+[ ] Growth: [action, how many times]
+
+SPRINT 2 = YEAR 2 (5 weeks)
+Dates: [the next day, a Monday] to [the Sunday that ends week 10]
+Focus: [one clear thing]
+If I only had 5 weeks to make a full year of progress, what would I actually do this week?
+[ ] Career and money: [action, how many times]
+[ ] Health: [action, how many times]
+[ ] Relationships: [action, how many times]
+[ ] Growth: [action, how many times]
+
+SPRINT 3 = YEAR 3 (5 weeks)
+Dates: [the next day, a Monday] to [the Sunday that ends week 15]
+Focus: [one clear thing]
+If I only had 5 weeks to make a full year of progress, what would I actually do this week?
+[ ] Career and money: [action, how many times]
+[ ] Health: [action, how many times]
+[ ] Relationships: [action, how many times]
+[ ] Growth: [action, how many times]
+
+SPRINT 4 = YEAR 4 (5 weeks)
+Dates: [the next day, a Monday] to [the Sunday that ends week 20]
+Focus: [one clear thing]
+If I only had 5 weeks to make a full year of progress, what would I actually do this week?
+[ ] Career and money: [action, how many times]
+[ ] Health: [action, how many times]
+[ ] Relationships: [action, how many times]
+[ ] Growth: [action, how many times]
+
+SPRINT 5 = YEAR 5 (6 weeks)
+Dates: [the next day, a Monday] to [the Sunday that ends week 26]
+Focus: [one clear thing]
+If I only had 6 weeks to make a full year of progress, what would I actually do this week?
+[ ] Career and money: [action, how many times]
+[ ] Health: [action, how many times]
+[ ] Relationships: [action, how many times]
+[ ] Growth: [action, how many times]
+```
+
+### Template 3: Weekly non-negotiables
+
+```text
+MY WEEKLY NON-NEGOTIABLES
+Every week, every sprint, even the bad weeks.
+
+[ ] [Small thing, how many times]
+[ ] [Small thing, how many times]
+[ ] [Small thing, how many times]
+[ ] [Optional fourth]
+[ ] [Optional fifth]
+```
+
+### Template 4: The Sunday check-in
+
+```text
+Run my Sunday check-in. Everything you need is in this message.
+
+MY SPRINTS
+Each date is the Sunday that ends that week.
+Sprint 1 (focus: [focus]). Starts [start date, with the year]. Weeks 1 to 5 end: [5 Sundays]
+Sprint 2 (focus: [focus]). Weeks 1 to 5 end: [5 Sundays]
+Sprint 3 (focus: [focus]). Weeks 1 to 5 end: [5 Sundays]
+Sprint 4 (focus: [focus]). Weeks 1 to 5 end: [5 Sundays]
+Sprint 5 (focus: [focus]). Weeks 1 to 6 end: [6 Sundays, with the year on the last one]
+
+MY CHECKLISTS
+Sprint 1: [actions by area]
+Sprint 2: [actions by area]
+Sprint 3: [actions by area]
+Sprint 4: [actions by area]
+Sprint 5: [actions by area]
+
+MY WEEKLY NON-NEGOTIABLES
+[3 to 5 small things]
+
+HOW TO RUN IT
+1. Check today's date. If you can't see it, ask me. If it's before my start date, tell me when I start and stop there. If it's more than 2 days after my last Sunday, tell me my 6 months are done and stop there.
+2. Find my week in the list of Sundays. If today is on the list, that's my week. If today is Monday or Tuesday, I'm doing this late, so use the Sunday that just passed, if it's on the list. On any other day, use the next Sunday on the list.
+3. Tell me which sprint and week I'm in, like "Sprint 2 of 5, week 3 of 5", and my focus.
+4. Show this sprint's checklist and my non-negotiables as boxes to tick.
+5. Then ask me these three questions in one message, and wait for my answers:
+   - What went well?
+   - What didn't get done?
+   - What are the 3 most important things for next week?
+   If you can see the 3 things I picked last week, show them too. If you can't, ask me what they were. Don't guess.
+6. After I answer, give me my 3 things for next week as a short list. If something didn't get done, help me make it smaller, move it or drop it. No guilt.
+7. If this is the last week of Sprint 1, 2, 3 or 4, tell me what the next sprint's focus and checklist are before you ask about next week, and ask if I want to change anything.
+8. If this is the last week of Sprint 5, skip the question about next week. Ask what changed in the last 6 months and what I want to do next, and remind me to turn this check-in off if it's scheduled.
+```
+
+---
+
+## Rules that keep it working
+
+- **One focus per sprint.** If everything is the focus, nothing is.
+- **Change the plan when life changes.** Swapping a focus or shrinking a checklist is part of it. When the plan changes, make a new check-in too, and replace the old one.
+- **Missed a week? Keep the dates.** Pick up at the week you're in now. Don't restart the sprint.
+- **The non-negotiables come first on a bad week.** The checklist can wait.
+- **Keep it private.** The plan and the check-in have personal goals in them, so don't post them anywhere public.
