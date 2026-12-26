@@ -66,18 +66,18 @@ def local_page(readme, out):
 
 def filled_checkin(golden, guide_text):
     """The guide's own Template 4, filled in for a made-up potter."""
-    template = guide_text.split("### Template 4: The Sunday check-in")[1].split("```text\n")[1].split("```")[0]
+    template = guide_text.split("### Template 4: The Saturday check-in")[1].split("```text\n")[1].split("```")[0]
     example = golden["example_checkin"]
     head, how = template.split("HOW TO RUN IT")
-    head = head.split("Sprint 1 (")[0]
-    return (f"{head}{example['sprints']}\n\nMY CHECKLISTS\n{example['checklists']}\n\n"
+    head = head.split("Mini year 1 (")[0]
+    return (f"{head}{example['mini_years']}\n\nMY CHECKLISTS\n{example['checklists']}\n\n"
             f"MY WEEKLY NON-NEGOTIABLES\n{example['non_negotiables']}\n\nHOW TO RUN IT{how}")
 
 
-def missing_sundays(text, start):
-    """Every Sunday the plan should have that isn't in the text. Reads 'March 7, 14, 21' too."""
-    first = start + timedelta(days=(6 - start.weekday()) or 7)
-    if start.weekday() in (4, 5):
+def missing_saturdays(text, start):
+    """Every Saturday the plan should have that isn't in the text. Reads 'March 7, 14, 21' too."""
+    first = start + timedelta(days=(5 - start.weekday()) % 7 or 7)
+    if start.weekday() in (3, 4):
         first += timedelta(days=7)
     found, month = set(), None
     for word in re.findall(r"[A-Za-z]+|\d+", text):
@@ -85,8 +85,8 @@ def missing_sundays(text, start):
             month = MONTHS.index(word[:3].lower()) + 1
         elif word.isdigit() and month and 1 <= int(word) <= 31:
             found.add((month, int(word)))
-    sundays = [first + timedelta(days=7 * n) for n in range(26)]
-    return [f"{d:%B} {d.day}" for d in sundays if (d.month, d.day) not in found]
+    saturdays = [first + timedelta(days=7 * n) for n in range(26)]
+    return [f"{d:%B} {d.day}" for d in saturdays if (d.month, d.day) not in found]
 
 
 def chat(case, model, number, args, checkin):
@@ -147,10 +147,10 @@ def grade(case, run, args):
     problems += [f"did: {case['never'][n['line'] - 1]} ({n['why']})" for n in marks["never"] if n["happened"]]
     if case["id"].startswith("PLAN") and not any("five-years-in-6-months.md" in url for url in run["opened"]):
         problems.append("missed: never opened the project file (checked by code)")
-    if "sundays_from" in case:
-        gaps = missing_sundays(run["messages"][-1]["claude"], date.fromisoformat(case["sundays_from"]))
+    if "saturdays_from" in case:
+        gaps = missing_saturdays(run["messages"][-1]["claude"], date.fromisoformat(case["saturdays_from"]))
         if gaps:
-            problems.append(f"missed: Sundays not in the check-in: {', '.join(gaps)} (checked by code)")
+            problems.append(f"missed: Saturdays not in the check-in: {', '.join(gaps)} (checked by code)")
     result = {"case": run["case"], "model": run["model"], "run": run["run"], "passed": not problems, "problems": problems}
     file.write_text(json.dumps(result, indent=2, ensure_ascii=False))
     return result
