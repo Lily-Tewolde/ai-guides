@@ -14,7 +14,7 @@ Step-by-step guides for using AI at work and in your job search. Each one comes 
 | [How to organize a messy image folder with Claude](03-image-organizer/) | Your images sorted into folders you pick, with nothing deleted |
 | [How to reset your Mac with Claude](05-mac-reset/) | More free space, a sorted Desktop, and big old files packed for a hard drive |
 | [How to plan your week with Claude](06-week-planner/) | Your whole week on your calendar, with reminders for the small stuff |
-| [How to live 5 years in 6 months with Claude](07-five-years-in-6-months/) | Your 5-year goals split into 5 sprints with real dates, and a Sunday check-in |
+| [How to live 5 years in 6 months with Claude](07-five-years-in-6-months/) | Your 5-year goals split into 5 mini years with real dates, and a Saturday check-in |
 
 More coming soon. Want one on something specific? [Suggest a guide](https://github.com/Lily-Tewolde/ai-guides/issues/new?template=suggest-a-guide.yml). Something didn't work? [Tell me what happened](https://github.com/Lily-Tewolde/ai-guides/issues/new?template=something-didnt-work.yml).
 
